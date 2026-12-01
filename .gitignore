@@ -14,3 +14,10 @@ game/export_presets.cfg
 
 *.tmp
 *.log
+
+# Duze dane lokalne i kopie zapasowe
+game/data/scene_data*.json
+game/scripts/*backup*
+game/scripts/*before_*.gd
+game/scripts/*before_*.gd.uid
+tools/*.backup
