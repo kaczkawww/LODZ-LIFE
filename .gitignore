@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+/data/
+/generated/
+*.osm.pbf
+*.geojson
+
+game/.godot/
+game/.import/
+game/export.cfg
+game/export_presets.cfg
+
+*.tmp
+*.log
